@@ -1,0 +1,123 @@
+.contact {
+  width: 380px;
+  background: #f3f4f6;
+  border-right: 1px solid #e0e0e0;
+  padding: 0 0 0 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.contact-item:hover {
+  background: #e0e0e0;
+}
+
+.address-contact-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.address-contact-icon i {
+  font-size: 40px;
+  color: #224272;
+}
+.div-contact {
+  font-weight: 300;
+  color: #000;
+  font-size: 1.3rem;
+}
+.contact-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #f5f6fa;
+}
+.contact-header {
+  background: #e2e1e1;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #000;
+  gap: 20px;
+}
+.contact-header i {
+  font-size: 40px;
+  color: #224272;
+}
+.invite-list {
+  margin: 30px 20px 10px 20px;
+  background: #f8f9fb;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04);
+}
+.invite-title {
+  font-size: 20px;
+  font-weight: 500;
+  margin: 20px;
+  color: #000;
+}
+.invite-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0px;
+}
+.friend-avatar {
+  width: 40px;
+  height: 40px;
+  margin: 0 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.friend-avatar i {
+  font-size: 40px;
+  color: #000;
+}
+.invite-name {
+  flex: 1;
+  font-size: 18px;
+  color: #2d3a4a;
+}
+.invite-btn {
+  border: none;
+  border-radius: 5px;
+  padding: 7px 18px;
+  font-size: 14px;
+  margin-left: 5px;
+  margin-right: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.invite-btn.accept {
+  background: #43b6a8;
+  color: #fff;
+}
+.invite-btn.decline {
+  background: #e0e0e0;
+  color: #2d3a4a;
+}
+.invite-btn.accept:hover {
+  background: #369e8e;
+}
+.invite-btn.decline:hover {
+  background: #bdbdbd;
+}
+hr {
+  border: none;
+  border-top: 1px solid #e0e0e0;
+  margin: 10px 0;
+}

@@ -1,0 +1,130 @@
+body {
+  background: #ffffff;
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+}
+.header {
+  background: color-mix(in srgb, #2563eb 20%, #27ae60 70%);
+  padding: 12px 0 12px 0;
+  display: flex;
+  align-items: center;
+}
+.header-logo {
+  display: flex;
+  align-items: center;
+  margin-left: 16px;
+}
+.header-logo img {
+  height: 55px;
+  width: 50px;
+  margin-right: 10px;
+}
+
+.mogra-regular {
+  color: #fff;
+  font-family: "Mogra", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2rem;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 88vh;
+}
+.signup-login-form {
+  background: linear-gradient(135deg, #1abc9c71 0%, #3498dc71 100%);
+  border-radius: 14px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+  padding: 40px 32px 32px 32px;
+  min-width: 350px;
+  max-width: 370px;
+  width: 100%;
+}
+.signup-login-form h2 {
+  text-align: center;
+  color: #1a3557;
+  margin-bottom: 16px;
+  margin-top: 4px;
+  font-size: 2.2rem;
+  letter-spacing: 2px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  color: #1a3557;
+  font-size: 1rem;
+}
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #cfd8dc;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+}
+.form-group input:focus {
+  border-color: #6ab7b7;
+}
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px;
+}
+.checkbox-group input[type="checkbox"] {
+  margin-right: 8px;
+}
+.signup-login-btn {
+  width: 40%;
+  font-family: "Roboto", sans-serif;
+  background: #43b6a8;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 0;
+  font-size: 1.4rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin: 20px;
+
+  transition: background 0.2s;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.signup-login-btn:hover {
+  background: #369e8e;
+}
+.login-link {
+  text-align: center;
+  margin-top: 5px;
+  color: #1a3557;
+  font-size: 1rem;
+}
+
+.login-link a {
+  color: #369e8e;
+  text-decoration: underline;
+  font-weight: 500;
+}
+.sign_up-link {
+  text-align: right;
+  margin-top: 5px;
+  color: #1a3557;
+  font-size: 1rem;
+}
+.sign_up-link a {
+  color: #369e8e;
+  text-decoration: underline;
+  font-weight: 500;
+}

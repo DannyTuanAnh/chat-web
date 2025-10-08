@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PycTalk Chat</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome CDN -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/list_friend.css" />
+  </head>
+  <body>
+    <!-- Modal thêm bạn -->
+    <div class="modal-overlay" id="modal-add-friend">
+      <div class="modal">
+        <span class="modal-title">Thêm bạn</span>
+        <span class="modal-close" id="close-modal">x</span>
+        <div class="modal-subtitle">Có thể bạn quen</div>
+        <div class="modal-list">
+          <div>Đang tải...</div>
+        </div>
+      </div>
+    </div>
+    <div class="main">
+      <div class="sidebar">
+        <div class="sidebar-icon" onclick="window.location.href='index.html'">
+          <div class="sidebar-logo" id="chat">
+            <img src="assets/img/logo.png" alt="Logo" />
+          </div>
+        </div>
+        <div
+          class="sidebar-icon"
+          id="contacts"
+          onclick="window.location.href='contact.html'"
+        >
+          <div
+            class="icon-wrapper"
+            style="position: relative; display: inline-block"
+          >
+            <i class="fa-regular fa-address-book"></i>
+            <!-- Badge sẽ được JS append vào đây -->
+          </div>
+        </div>
+        <div class="sidebar-icon" id="add-contact">
+          <i class="fa-solid fa-user-plus"></i>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="sidebar-icon"><i class="fa-solid fa-user"></i></div>
+          <div class="sidebar-icon" id="logout">
+            <i class="fa-solid fa-right-from-bracket"></i>
+          </div>
+        </div>
+      </div>
+      <div class="contact">
+        <div class="contact-item" onclick="window.location.href='contact.html'">
+          <div class="address-contact-icon">
+            <i class="fa-solid fa-handshake"></i>
+          </div>
+          <div class="div-contact">Lời mời kết bạn</div>
+        </div>
+        <div
+          class="contact-item"
+          onclick="window.location.href='listFriend.html'"
+        >
+          <div class="address-contact-icon">
+            <i class="fa-solid fa-list"></i>
+          </div>
+          <div class="div-contact">Danh sách bạn bè</div>
+        </div>
+      </div>
+      <div class="contact-area">
+        <div class="contact-header">
+          <i class="fa-solid fa-list"></i>
+          <div>Danh sách bạn bè</div>
+        </div>
+        <div class="friend-list-area">
+          <div class="friend-list-title">Bạn bè (0)</div>
+          <div class="friend-search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Tìm bạn" />
+          </div>
+          <div class="friend-list-items"></div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/jwt-decode@3.1.2/build/jwt-decode.min.js"></script>
+    <script src="./js/config.js"></script>
+    <script src="./js/modal_add_contact.js"></script>
+    <script src="./js/add-contact.js"></script>
+    <script src="./js/check_token.js"></script>
+    <script src="./js/list_friend.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/logout.js"></script>
+  </body>
+</html>

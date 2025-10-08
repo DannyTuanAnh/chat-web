@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng nhập PycTalk</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mogra&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/login_sign_up.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="header-logo">
+        <img src="assets/img/logo.png" alt="Logo" />
+        <span class="mogra-regular">PycTalk</span>
+      </div>
+    </div>
+    <div class="container">
+      <form id="login-form" class="signup-login-form">
+        <h2>ĐĂNG NHẬP</h2>
+        <div></div>
+        <div class="form-group">
+          <label for="email_login">Email</label>
+          <input
+            type="email"
+            id="email_login"
+            name="email_login"
+            placeholder="Nhập email..."
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="password_login">Mật khẩu</label>
+          <input
+            type="password"
+            id="password_login"
+            name="password_login"
+            placeholder="Nhập mật khẩu..."
+            required
+          />
+        </div>
+
+        <div>
+          <div class="sign_up-link">
+            Chưa có tài khoản?
+            <a href="./sign_up.html">Đăng ký</a>
+          </div>
+        </div>
+
+        <button type="submit" class="signup-login-btn">Đăng nhập</button>
+      </form>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/jwt-decode@3.1.2/build/jwt-decode.min.js"></script>
+    <script src="./js/config.js"></script>
+    <script src="./js/login.js"></script>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng ký PycTalk</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mogra&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/login_sign_up.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="header-logo">
+        <img src="assets/img/logo.png" alt="Logo" />
+        <span class="mogra-regular">PycTalk</span>
+      </div>
+    </div>
+    <div class="container">
+      <form id="signup-form" class="signup-login-form">
+        <h2>ĐĂNG KÝ</h2>
+        <div></div>
+        <div class="form-group">
+          <label for="fullname">Họ và tên</label>
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Họ và tên..."
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="email_signup">Email</label>
+          <input
+            type="email"
+            id="email_signup"
+            name="email_signup"
+            placeholder="Email..."
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="password_signup">Mật khẩu</label>
+          <input
+            type="password"
+            id="password_signup"
+            name="password_signup"
+            placeholder="Mật khẩu..."
+            required
+          />
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="agree" name="agree" />
+          <label for="agree">Tôi đồng ý với điều khoản</label>
+        </div>
+        <button type="submit" class="signup-login-btn">Đăng ký</button>
+        <div class="login-link">
+          Bạn đã có tài khoản?
+          <div class="login-link">
+            <a href="./login.html">Đăng nhập</a>
+          </div>
+        </div>
+      </form>
+    </div>
+    <script src="./js/config.js"></script>
+    <script src="./js/sign_up.js"></script>
+  </body>
+</html>
